@@ -1,0 +1,6 @@
+.env/
+.git/
+.vscode/
+.zed/
+.DS_Store
+target/
